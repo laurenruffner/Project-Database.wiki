@@ -1,5 +1,7 @@
-Welcome to the 315 Project 1-Database wiki!
-
+## Welcome to the Project-Database wiki!
+### CSCE 315 Project 1
+Lauren Ruffner, Alisah Cervantes, Natalie Martinez, Hanna Mitschke
+***
 9/23/19 3:10 PM
 Hanna Mitschke
 Phase 2, step 1, batches 0 and 1
