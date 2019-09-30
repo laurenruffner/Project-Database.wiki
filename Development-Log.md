@@ -1,4 +1,4 @@
-Welcome to the Project-Database wiki!
+Welcome to the 315 Project 1-Database wiki!
 
 9/23/19 3:10 PM
 Hanna Mitschke
@@ -16,7 +16,31 @@ Phase 2, step 1, batch 4
 Lauren Ruffner
 Phase 2, step 1, batch 5
 
+9/25/19 2:15 PM
+Lauren Ruffner
+Phase 2, step 2, ANTLR4 Listener Setup guide
+
 ...
+
+9/28/19 8:38 AM
+Lauren Ruffner
+Phase 2, step 3, added way to insert data and print table
+
+9/28/19 12:21 PM
+Lauren Ruffner
+Phase 2, step 3, added way to retrieve data with specific primary ID
+
+9/28/19 2:00 PM
+Lauren Ruffner
+Phase 2, step 3, changed some implementation with primary ID
+
+9/28/19 7:20 PM
+Lauren Ruffner
+Phase 2, step 3, added Dijkstra's shunting yard algorithm
+
+9/30/19 11:11 AM
+Lauren Ruffner
+Phase 2, step 3, added == and adds to temp stack
 
 9/30/19 11:44 AM
 Alisah Cervantes
