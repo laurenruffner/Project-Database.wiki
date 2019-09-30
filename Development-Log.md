@@ -22,7 +22,9 @@ Phase 2, step 1, batch 5
 Lauren Ruffner
 Phase 2, step 2, ANTLR4 Listener Setup guide
 
-...
+9/27/19 12:24 PM
+Lauren Ruffner
+Phase 2, step 3, added create table
 
 9/28/19 8:38 AM
 Lauren Ruffner
@@ -55,3 +57,7 @@ Phase 2, step 3, added &&
 9/30/19 2:11 PM
 Hanna Mitschke
 Phase 2, step 3, added <, >, <=, >=
+
+9/30/19 3:07 PM
+Lauren Ruffner
+Phase 2, step 3, added ||
