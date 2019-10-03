@@ -61,3 +61,27 @@ Phase 2, step 3, added <, >, <=, >=<br>
 9/30/19 3:07 PM<br>
 Lauren Ruffner<br>
 Phase 2, step 3, added ||<br>
+
+10/1/19 9:53 AM<br>
+Lauren Ruffner<br>
+Phase 2, step 3, added projection and insert into values from relation<br>
+
+10/1/19 11:22 PM<br>
+Lauren Ruffner<br>
+Phase 2, step 3, added show, rename, delete from where, and update<br>
+
+10/2/19 11:42 AM<br>
+Lauren Ruffner<br>
+Phase 2, step 3, added query table making, union, and difference<br>
+
+10/2/19 4:23 PM<br>
+Lauren Ruffner<br>
+Phase 2, step 3, added open<br>
+
+10/2/19 5:54 PM<br>
+Hanna Mitschke<br>
+Phase 2, step 3, added write, close, and exit<br>
+
+10/2/19 7:12 PM<br>
+Alisah Cervantes<br>
+Phase 2, step 3, added product<br>
