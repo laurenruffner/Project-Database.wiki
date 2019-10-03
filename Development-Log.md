@@ -1,7 +1,7 @@
 ## Welcome to the Project-Database wiki!
 ### CSCE 315 Project 1
 Section 909<br>
-Lauren Ruffner, Alisah Cervantes, Natalie Martinez, Hanna Mitschke
+Lauren Ruffner, Alisah Cervantes, Natalie Martinez, & Hanna Mitschke
 ***
 9/23/19 3:10 PM<br>
 Hanna Mitschke<br>
