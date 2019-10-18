@@ -110,4 +110,16 @@ Phase 3: added query 3<br>
 
 10/12/19 9:43 PM<br>
 Hanna Mitschke<br>
-Phase 3: added GUI implementation with query 3
+Phase 3: added GUI implementation with query 3<br>
+
+10/15/19 10:01 AM<br>
+Alisah Cervantes<br>
+Phase 3: added query 2<br>
+
+10/15/19 9:58 PM<br>
+Lauren Ruffner<br>
+Phase 3: debugging queries<br>
+
+10/15/19 11:00 PM<br>
+Hanna Mitschke<br>
+Phase 3: added GUI implementation with query 2<br>
